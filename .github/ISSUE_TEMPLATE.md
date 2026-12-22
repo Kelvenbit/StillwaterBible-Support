@@ -6,4 +6,4 @@
 
 **Steps to reproduce** (use a sample passage and made-up text)
 
-**Stillwater and iOS or iPadOS versions** (optional)
+**By the Brook and iOS or iPadOS versions** (optional)
